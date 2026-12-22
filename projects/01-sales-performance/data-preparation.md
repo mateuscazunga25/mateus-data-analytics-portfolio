@@ -23,7 +23,7 @@ Definir uma preparação reproduzível para transformar a tabela bruta de vendas
 1. Promover a primeira linha a cabeçalhos.
 2. Aplicar `Trim` e `Clean` aos campos de texto.
 3. Normalizar categorias, canais e estados para uma grafia única.
-4. Remover duplicados apenas depois de validar a chave do registo.
+4. Remover apenas linhas integralmente duplicadas na primeira passagem. Não eliminar por `Pedido_ID` isoladamente: um pedido pode conter vários produtos. Auditar a combinação `Pedido_ID` + `Produto_ID` antes de decidir se representa uma chave única.
 5. Converter datas para o tipo `date`.
 6. Converter quantidade, preço, desconto e custo para tipos numéricos.
 7. Preservar nulos de origem; não preencher valores sem regra de negócio documentada.
@@ -49,9 +49,9 @@ Definir uma preparação reproduzível para transformar a tabela bruta de vendas
 
 ## Evidência a anexar posteriormente
 
-- Capturas ou ficheiro M da consulta Power Query.
+- Ficheiro M da consulta Power Query (`power-query-cleaning.m`) e capturas da execução.
 - Exportação da tabela tratada.
 - Registo dos controlos de qualidade.
 - Versão do modelo Power BI com as relações validadas.
 
-> Estado actual: este documento define o procedimento. A execução da limpeza ainda não está confirmada no repositório.
+> Estado actual: existe um modelo M inicial em `power-query-cleaning.m`, ainda por executar e validar contra o ficheiro Excel real. A limpeza dos dados ainda não está confirmada.
