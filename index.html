@@ -2,87 +2,75 @@
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Data Analytics Portfolio | Mateus Cazunga</title>
-  <meta name="description" content="Portfólio profissional de análise de dados com Excel, Power BI, SQL e Power Query.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Portfólio de Mateus Cazunga: análise de dados, Excel, Power BI, SQL e Power Query.">
+  <title>Mateus Cazunga | Data Analytics Portfolio</title>
   <style>
-    :root { --navy:#0f172a; --blue:#2563eb; --ink:#1e293b; --muted:#64748b; --light:#f8fafc; --line:#e2e8f0; }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family: Arial, sans-serif; color:var(--ink); background:white; line-height:1.6; }
-    header { background:linear-gradient(135deg,var(--navy),#1d4ed8); color:white; padding:72px 20px 64px; }
-    .container { width:min(1080px,92%); margin:auto; }
-    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:64px; }
-    nav a { color:white; text-decoration:none; margin-left:20px; font-size:.95rem; }
-    .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:.78rem; opacity:.8; }
-    h1 { font-size:clamp(2.2rem,5vw,4.2rem); line-height:1.05; margin:14px 0; }
-    .hero-text { max-width:720px; font-size:1.1rem; opacity:.92; }
-    .buttons { margin-top:28px; display:flex; gap:12px; flex-wrap:wrap; }
-    .btn { display:inline-block; padding:12px 18px; border-radius:8px; text-decoration:none; font-weight:700; }
-    .btn-primary { background:white; color:var(--navy); }
-    .btn-outline { border:1px solid rgba(255,255,255,.5); color:white; }
-    section { padding:64px 0; }
-    .section-title { font-size:2rem; margin:0 0 10px; }
-    .section-lead { color:var(--muted); max-width:720px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin-top:28px; }
-    .card { border:1px solid var(--line); border-radius:14px; padding:22px; background:white; }
-    .card h3 { margin-top:0; }
-    .tag { display:inline-block; background:#dbeafe; color:#1d4ed8; padding:4px 9px; border-radius:999px; font-size:.78rem; font-weight:700; }
-    .muted { color:var(--muted); }
-    footer { background:var(--light); border-top:1px solid var(--line); padding:28px 0; color:var(--muted); }
+    :root{--bg:#0b1220;--panel:#111c30;--panel2:#14223a;--blue:#4f8cff;--cyan:#67d5e8;--text:#eef4ff;--muted:#a8b6cc;--line:rgba(180,202,235,.16);--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    a{color:inherit}.wrap{width:min(1120px,90%);margin:auto}.topbar{position:absolute;top:0;left:0;right:0;z-index:2}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em;text-decoration:none}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:26px}.navlinks a{font-size:.92rem;color:#d3def0;text-decoration:none}.navlinks a:hover,.textlink:hover{color:var(--cyan)}
+    .hero{position:relative;overflow:hidden;padding:156px 0 112px;background:radial-gradient(ellipse at 80% 20%,rgba(42,112,220,.28),transparent 38%),linear-gradient(135deg,#0b1220 15%,#102342 100%);border-bottom:1px solid var(--line)}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(103,213,232,.13);border-radius:50%;right:-140px;bottom:-250px;box-shadow:0 0 0 45px rgba(103,213,232,.025),0 0 0 90px rgba(103,213,232,.02)}
+    .eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.04;letter-spacing:-.055em;max-width:850px;margin:18px 0}.hero h1 span{color:var(--cyan)}.lead{max-width:700px;color:#c2cee0;font-size:1.13rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;font-weight:750;text-decoration:none;border:1px solid var(--line);transition:.2s}.primary{background:var(--blue);border-color:var(--blue);color:white}.primary:hover{background:#3977e8}.secondary{background:rgba(255,255,255,.04)}.secondary:hover{border-color:var(--cyan)}
+    .meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:42px;color:var(--muted);font-size:.9rem}.meta strong{color:var(--text);font-weight:650}
+    section{padding:82px 0}.section-head{max-width:700px;margin-bottom:34px}.kicker{color:var(--cyan);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.section-title{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.035em;margin:8px 0 12px}.section-intro{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.panel{background:linear-gradient(145deg,rgba(20,34,58,.94),rgba(17,28,48,.94));border:1px solid var(--line);border-radius:16px;padding:27px}.panel p{color:var(--muted);margin:0}.panel p+p{margin-top:14px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:16px;border-radius:12px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.fact strong{display:block;font-size:1.12rem}.fact small{color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:19px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.skill b{display:block;margin-bottom:5px}.skill span{font-size:.88rem;color:var(--muted)}
+    .projects{background:#0e192b;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{display:flex;flex-direction:column;min-height:250px;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.project.featured{border-color:rgba(79,140,255,.65);background:linear-gradient(145deg,#172b4b,#111c30)}.project-num{font-size:.75rem;letter-spacing:.12em;color:var(--cyan);font-weight:800}.project h3{font-size:1.15rem;margin:12px 0 8px}.project p{color:var(--muted);font-size:.92rem;margin:0 0 18px}.status{font-size:.75rem;color:#c4d8ff;background:rgba(79,140,255,.14);padding:5px 9px;border-radius:999px;align-self:flex-start}.project a{margin-top:auto;color:var(--cyan);font-weight:700;text-decoration:none;font-size:.9rem}
+    .approach{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:steps}.step{padding:20px 18px;border-left:2px solid var(--blue);background:rgba(255,255,255,.025)}.step b{display:block;margin-bottom:6px}.step p{margin:0;color:var(--muted);font-size:.9rem}
+    .contact{padding:60px 0;background:linear-gradient(120deg,#132a4c,#0d1a2e);border-top:1px solid var(--line)}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:24px}.contact p{color:var(--muted);margin:6px 0 0}
+    footer{padding:24px 0;color:#8292aa;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:repeat(2,1fr)}.approach{grid-template-columns:repeat(2,1fr)}.contact-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.nav{height:auto;padding:22px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:16px;flex-wrap:wrap}.hero{padding:160px 0 82px}.hero h1{font-size:2.8rem}.project-grid,.skills,.approach{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}section{padding:64px 0}}
   </style>
 </head>
 <body>
-  <header id="top">
-    <div class="container">
-      <nav>
-        <strong>Data Analytics Portfolio</strong>
-        <div>
-          <a href="#about">Sobre</a>
-          <a href="#projects">Projectos</a>
-          <a href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio" target="_blank" rel="noreferrer">GitHub</a>
-        </div>
-      </nav>
-      <div class="eyebrow">Excel · Power BI · SQL · Power Query</div>
-      <h1>Transformar dados em decisões de negócio.</h1>
-      <p class="hero-text">Portfólio profissional de análise de dados com estudos de caso práticos, documentação técnica e dashboards orientados para resultados.</p>
-      <div class="buttons">
-        <a class="btn btn-primary" href="#projects">Ver projectos</a>
-        <a class="btn btn-outline" href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio" target="_blank" rel="noreferrer">Abrir GitHub</a>
-      </div>
-    </div>
-  </header>
-
+  <header class="topbar"><div class="wrap nav">
+    <a class="brand" href="#inicio">MATEUS<span>.</span>CAZUNGA</a>
+    <nav class="navlinks" aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#competencias">Competências</a><a href="#projectos">Projectos</a><a href="#contacto">Contacto</a></nav>
+  </div></header>
   <main>
-    <section id="about">
-      <div class="container">
-        <h2 class="section-title">Sobre este portfólio</h2>
-        <p class="section-lead">Este website acompanha seis projectos de análise de dados, desde a preparação e limpeza dos dados até à apresentação de KPIs, insights e recomendações.</p>
-        <div class="grid">
-          <div class="card"><h3>Preparação de dados</h3><p class="muted">Power Query, validação, tratamento de nulos, normalização e organização das tabelas.</p></div>
-          <div class="card"><h3>Modelação e métricas</h3><p class="muted">Modelos relacionais, medidas DAX e indicadores orientados para perguntas de negócio.</p></div>
-          <div class="card"><h3>Comunicação</h3><p class="muted">Dashboards e documentação claros para apoiar decisões de gestão.</p></div>
-        </div>
+    <section class="hero" id="inicio"><div class="wrap">
+      <div class="eyebrow">Data Analytics · Business Intelligence</div>
+      <h1>Transformo dados em <span>decisões</span> com impacto.</h1>
+      <p class="lead">Sou Mateus Cazunga, profissional da área de formação em Excel e análise de dados, interessado em transformar informação em conhecimento útil para apoiar decisões de negócio.</p>
+      <div class="actions"><a class="btn primary" href="#projectos">Explorar projectos <span aria-hidden="true">&nbsp;↗</span></a><a class="btn secondary" href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio" target="_blank" rel="noopener noreferrer">Visitar GitHub</a></div>
+      <div class="meta"><span><strong>Ferramentas:</strong> Excel · Power BI · SQL</span><span><strong>Base:</strong> Luanda, Angola</span></div>
+    </div></section>
+    <section id="sobre"><div class="wrap">
+      <div class="section-head"><div class="kicker">01 / Sobre</div><h2 class="section-title">Curiosidade pelos dados. Foco em soluções.</h2><p class="section-intro">Uma apresentação do meu percurso e da forma como abordo desafios de análise.</p></div>
+      <div class="about-grid">
+        <div class="panel"><p>Tenho experiência como formador de Excel e análise de dados e um percurso anterior em suporte técnico de TI. Essa combinação permite-me olhar para os dados com atenção à componente técnica e à comunicação dos resultados.</p><p>Encontro-me a frequentar Engenharia Informática na Universidade Privada de Angola (UPRA) e procuro aprofundar competências em preparação, análise, visualização e interpretação de dados.</p><p>Este portfólio reúne estudos de caso práticos, com problemas de negócio, tratamento de dados, indicadores, dashboards e recomendações. Os projectos com empresas fictícias serão identificados como simulações.</p></div>
+        <div class="panel facts"><div class="fact"><strong>Excel</strong><small>Análise e automatização</small></div><div class="fact"><strong>Power BI</strong><small>Dashboards e KPIs</small></div><div class="fact"><strong>SQL</strong><small>Consulta de dados</small></div><div class="fact"><strong>Power Query</strong><small>Preparação de dados</small></div></div>
       </div>
-    </section>
-
-    <section id="projects" style="background:var(--light);">
-      <div class="container">
-        <h2 class="section-title">Projectos</h2>
-        <p class="section-lead">O Projecto 01 é o foco actual. Os restantes estão planeados para as próximas fases do portfólio.</p>
-        <div class="grid">
-          <article class="card"><span class="tag">Em preparação</span><h3>01 — TechDistrib Angola</h3><p class="muted">Análise de vendas e desempenho comercial de uma distribuidora fictícia de equipamentos electrónicos em Angola.</p><a href="projects/01-sales-performance/README.md">Ver documentação →</a></article>
-          <article class="card"><span class="tag">Planeado</span><h3>02 — Análise financeira</h3><p class="muted">Receitas, custos, margens e rentabilidade.</p></article>
-          <article class="card"><span class="tag">Planeado</span><h3>03 — Clientes e telecomunicações</h3><p class="muted">Segmentação, retenção e churn.</p></article>
-          <article class="card"><span class="tag">Planeado</span><h3>04 — Recursos humanos</h3><p class="muted">Estrutura, rotatividade e desempenho.</p></article>
-          <article class="card"><span class="tag">Planeado</span><h3>05 — Stocks e produtos</h3><p class="muted">Rotação, rupturas e reposição.</p></article>
-          <article class="card"><span class="tag">Planeado</span><h3>06 — Business Intelligence</h3><p class="muted">Visão integrada para apoio à decisão.</p></article>
-        </div>
+    </div></section>
+    <section id="competencias"><div class="wrap">
+      <div class="section-head"><div class="kicker">02 / Competências</div><h2 class="section-title">Ferramentas e métodos</h2><p class="section-intro">Tecnologias que utilizo e desenvolvo nos meus estudos de caso.</p></div>
+      <div class="skills">
+        <div class="skill"><b>Microsoft Excel</b><span>Fórmulas, tabelas dinâmicas, dashboards e análise.</span></div>
+        <div class="skill"><b>Power BI</b><span>Modelação, DAX, visualização e indicadores.</span></div>
+        <div class="skill"><b>Power Query</b><span>Limpeza, transformação e preparação de dados.</span></div>
+        <div class="skill"><b>SQL</b><span>Consultas, filtros, agregações e exploração de dados.</span></div>
       </div>
-    </section>
+    </div></section>
+    <section class="projects" id="projectos"><div class="wrap">
+      <div class="section-head"><div class="kicker">03 / Portfólio</div><h2 class="section-title">Projectos de análise de dados</h2><p class="section-intro">Seis estudos de caso planeados. O primeiro projecto está em preparação; os restantes serão desenvolvidos por fases.</p></div>
+      <div class="project-grid">
+        <article class="project featured"><span class="status">Em preparação</span><div class="project-num">PROJECTO 01</div><h3>TechDistrib Angola</h3><p>Análise de vendas e desempenho comercial de uma distribuidora fictícia de equipamentos electrónicos em Angola.</p><a href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio/tree/main/projects/01-sales-performance" target="_blank" rel="noopener noreferrer">Consultar projecto ↗</a></article>
+        <article class="project"><span class="status">Planeado</span><div class="project-num">PROJECTO 02</div><h3>Análise financeira</h3><p>Receitas, custos, margens e rentabilidade para apoiar a gestão financeira.</p><a href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio/tree/main/projects/02-financial-analysis" target="_blank" rel="noopener noreferrer">Consultar no GitHub ↗</a></article>
+        <article class="project"><span class="status">Planeado</span><div class="project-num">PROJECTO 03</div><h3>Clientes e telecomunicações</h3><p>Segmentação de clientes, retenção, comportamento e análise de churn.</p><a href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio/tree/main/projects/03-customer-analytics" target="_blank" rel="noopener noreferrer">Consultar no GitHub ↗</a></article>
+        <article class="project"><span class="status">Planeado</span><div class="project-num">PROJECTO 04</div><h3>People / HR Analytics</h3><p>Análise de recursos humanos, rotatividade, estrutura e indicadores de pessoas.</p><a href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio/tree/main/projects/04-hr-analytics" target="_blank" rel="noopener noreferrer">Consultar no GitHub ↗</a></article>
+        <article class="project"><span class="status">Planeado</span><div class="project-num">PROJECTO 05</div><h3>Stocks e desempenho</h3><p>Rotação de inventário, disponibilidade, rupturas e desempenho de produtos.</p><a href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio/tree/main/projects/05-inventory-analysis" target="_blank" rel="noopener noreferrer">Consultar no GitHub ↗</a></article>
+        <article class="project"><span class="status">Planeado</span><div class="project-num">PROJECTO 06</div><h3>Business Intelligence</h3><p>Integração de indicadores comerciais, financeiros e operacionais numa visão de negócio.</p><a href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio/tree/main/projects/06-business-intelligence" target="_blank" rel="noopener noreferrer">Consultar no GitHub ↗</a></article>
+      </div>
+    </div></section>
+    <section><div class="wrap">
+      <div class="section-head"><div class="kicker">04 / Metodologia</div><h2 class="section-title">Da pergunta à recomendação</h2><p class="section-intro">Cada projecto seguirá um processo estruturado e documentado.</p></div>
+      <div class="approach"><div class="step"><b>Compreender</b><p>Definir o problema, os objectivos e as perguntas de negócio.</p></div><div class="step"><b>Preparar</b><p>Limpar, validar, transformar e modelar os dados.</p></div><div class="step"><b>Analisar</b><p>Explorar padrões, calcular KPIs e construir visualizações.</p></div><div class="step"><b>Comunicar</b><p>Apresentar insights e recomendações sustentadas pelos dados.</p></div></div>
+    </div></section>
+    <section class="contact" id="contacto"><div class="wrap contact-inner"><div><div class="kicker">Vamos conectar?</div><h2 class="section-title">Interessado em dados e novas oportunidades.</h2><p>Visite o repositório para acompanhar a evolução dos projectos e consultar a documentação.</p></div><a class="btn primary" href="https://github.com/mateuscazunga25/mateus-data-analytics-portfolio" target="_blank" rel="noopener noreferrer">Aceder ao GitHub ↗</a></div></section>
   </main>
-
-  <footer>
-    <div class="container">© 2026 Mateus Cazunga · Portfólio de Análise de Dados</div>
-  </footer>
+  <footer><div class="wrap foot"><span>© 2026 Mateus Cazunga · Data Analytics Portfolio</span><span>Construído com HTML e CSS · Publicação via GitHub Pages</span></div></footer>
 </body>
 </html>
